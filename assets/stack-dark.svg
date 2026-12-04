@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 108" width="1100" height="108" role="img"><defs></defs><style>.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}.k0{animation:up .7s 0.05s both} .f0{animation:fl 4s 0.0s ease-in-out infinite}.k1{animation:up .7s 0.14s both} .f1{animation:fl 5s 0.3s ease-in-out infinite}.k2{animation:up .7s 0.23s both} .f2{animation:fl 6s 0.6s ease-in-out infinite}.k3{animation:up .7s 0.32s both} .f3{animation:fl 4s 0.9s ease-in-out infinite}.k4{animation:up .7s 0.41s both} .f4{animation:fl 5s 1.2s ease-in-out infinite}.k5{animation:up .7s 0.50s both} .f5{animation:fl 6s 1.5s ease-in-out infinite}.k6{animation:up .7s 0.59s both} .f6{animation:fl 4s 1.8s ease-in-out infinite}.k7{animation:up .7s 0.68s both} .f7{animation:fl 5s 2.1s ease-in-out infinite}.k8{animation:up .7s 0.77s both} .f8{animation:fl 6s 2.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><g transform="translate(0 0)"><g class="k0"><g class="f0">
+        <rect x=".5" y=".5" width="156" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#3178C6"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="104" lengthAdjust="spacing">TypeScript</text></g></g></g><g transform="translate(170 0)"><g class="k1"><g class="f1">
+        <rect x=".5" y=".5" width="125" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#5FA04E"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="73" lengthAdjust="spacing">Node.js</text></g></g></g><g transform="translate(309 0)"><g class="k2"><g class="f2">
+        <rect x=".5" y=".5" width="83" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#fbf0df"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="31" lengthAdjust="spacing">Bun</text></g></g></g><g transform="translate(406 0)"><g class="k3"><g class="f3">
+        <rect x=".5" y=".5" width="114" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#7F52FF"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="62" lengthAdjust="spacing">Kotlin</text></g></g></g><g transform="translate(534 0)"><g class="k4"><g class="f4">
+        <rect x=".5" y=".5" width="104" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#F05138"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="52" lengthAdjust="spacing">Swift</text></g></g></g><g transform="translate(652 0)"><g class="k5"><g class="f5">
+        <rect x=".5" y=".5" width="156" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#326CE5"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="104" lengthAdjust="spacing">Kubernetes</text></g></g></g><g transform="translate(822 0)"><g class="k6"><g class="f6">
+        <rect x=".5" y=".5" width="156" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#4169E1"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="104" lengthAdjust="spacing">PostgreSQL</text></g></g></g><g transform="translate(0 58)"><g class="k7"><g class="f7">
+        <rect x=".5" y=".5" width="114" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#D97757"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="62" lengthAdjust="spacing">Claude</text></g></g></g><g transform="translate(128 58)"><g class="k8"><g class="f8">
+        <rect x=".5" y=".5" width="187" height="44" rx="12" fill="#1d1c18" stroke="#2c2b27"/>
+        <circle cx="22" cy="22.5" r="6" fill="#ffb44a"/>
+        <text class="m" x="38" y="27.5" font-size="15" fill="#f4f3ef" textLength="135" lengthAdjust="spacing">LLMs &amp; Agents</text></g></g></g></svg>

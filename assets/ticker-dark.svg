@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 46" width="1100" height="46" role="img"><defs><linearGradient id="mf" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".08" stop-color="#fff"/><stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="mk"><rect width="1100" height="46" fill="url(#mf)"/></mask></defs><style>.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    @keyframes tk{to{transform:translateX(-1600px)}}
+    .tk{animation:tk 38s linear infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1100" height="46" fill="#1b1b18" rx="8"/>
+    <g mask="url(#mk)"><g class="tk">
+    <text class="m" x="0" y="29" font-size="16" letter-spacing="0" fill="#b3b2ad" textLength="1600" lengthAdjust="spacing" xml:space="preserve">EZFOX   ·   PACKFOX   ·   INVFOX   ·   VERICARO   ·   ZUNDERTRACK   ·   MIXFOX   ·   BARFOX   ·   CC CLOUD   ·   DESKRADIO   ·   </text>
+    <text class="m" x="1600" y="29" font-size="16" fill="#b3b2ad" textLength="1600" lengthAdjust="spacing" xml:space="preserve">EZFOX   ·   PACKFOX   ·   INVFOX   ·   VERICARO   ·   ZUNDERTRACK   ·   MIXFOX   ·   BARFOX   ·   CC CLOUD   ·   DESKRADIO   ·   </text>
+    <text class="m" x="3199" y="29" font-size="16" fill="#b3b2ad" textLength="1600" lengthAdjust="spacing" xml:space="preserve">EZFOX   ·   PACKFOX   ·   INVFOX   ·   VERICARO   ·   ZUNDERTRACK   ·   MIXFOX   ·   BARFOX   ·   CC CLOUD   ·   DESKRADIO   ·   </text>
+    </g></g>
+    <rect x=".5" y=".5" width="1099" height="45" rx="7.5" fill="none" stroke="#2c2b27"/></svg>

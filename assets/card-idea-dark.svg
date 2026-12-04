@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 540 200" width="540" height="200" role="img"><defs><clipPath id="cc"><rect x="1" y="1" width="538" height="198" rx="16"/></clipPath>
+    <radialGradient id="cg"><stop offset="0" stop-color="#ffb44a" stop-opacity="0.3"/><stop offset="1" stop-color="#ffb44a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cs" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><style>.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .s{font-family:'Instrument Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    @keyframes sh{0%{transform:translateX(-200px) skewX(-20deg)}30%,100%{transform:translateX(800px) skewX(-20deg)}}
+    @keyframes dash{to{stroke-dashoffset:-1480}}
+    @keyframes dotp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.7)}}
+    @keyframes arr{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+    @keyframes glw{0%,100%{opacity:.55}50%{opacity:1}}
+    @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    .sh{animation:sh 6.5s 3.5s ease-in-out infinite}
+    .bd{stroke-dasharray:90 1480;animation:dash 7s 3.5s linear infinite}
+    .dp{transform-origin:center;transform-box:fill-box;animation:dotp 2s ease-in-out infinite}
+    .ar{animation:arr 1.8s ease-in-out infinite}
+    .gl{animation:glw 5s ease-in-out infinite}
+    .in{animation:in .8s 0.45s both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><g class="in">
+    <rect x="1" y="1" width="538" height="198" rx="16" fill="#141412"/>
+    <g clip-path="url(#cc)"><ellipse class="gl" cx="500" cy="-20" rx="190" ry="130" fill="url(#cg)"/>
+    <g class="sh"><rect x="0" y="-20" width="90" height="240" fill="url(#cs)"/></g></g>
+    <rect x=".75" y=".75" width="538.5" height="198.5" rx="16" fill="none" stroke="#2c2b27" stroke-width="1.5"/>
+    <rect class="bd" x=".75" y=".75" width="538.5" height="198.5" rx="16" fill="none" stroke="#ffb44a" stroke-width="2.2" stroke-linecap="round"/>
+    <g transform="translate(0 0)"><g transform="translate(456 24)"><path d="M26 4l5 16 16 5-16 5-5 16-5-16-16-5 16-5z" fill="#ffb44a"/><circle cx="42" cy="10" r="3.5" fill="#c4dd24"/></g></g>
+    <circle class="dp" cx="34" cy="38" r="4" fill="#ffb44a"/>
+    <text class="m" x="46" y="42" font-size="12" letter-spacing="1.6" fill="#ffb44a">NEXT</text>
+    <text class="s" x="30" y="84" font-size="31" font-weight="700" letter-spacing="-1" fill="#f4f3ef">Got an idea?</text>
+    <text class="s" x="30" y="108" font-size="15" fill="#b3b2ad">I'm always up for a good one. Pitch it to me.</text>
+    <text class="m" x="30" y="178" font-size="13.5" fill="#ffb44a">pitch it at enricofranke.com</text>
+    <text class="m ar" x="269.59999999999997" y="178" font-size="15" fill="#ffb44a">→</text>
+    </g></svg>

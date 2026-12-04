@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 130" width="1100" height="130" role="img"><defs></defs><style>.m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .f{font-family:'Instrument Serif',Georgia,'Times New Roman',serif}
+    @keyframes w1{to{transform:translateX(-550px)}} @keyframes w2{to{transform:translateX(-550px)}}
+    .w1{animation:w1 9s linear infinite} .w2{animation:w2 14s linear infinite}
+    @keyframes pul{0%,100%{opacity:.6}50%{opacity:1}} .p{animation:pul 3s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1100" height="130" fill="none"/>
+    <g style="clip-path:inset(0)"><path class="w2" d="M0 78 Q137.5 60 275 78 Q412.5 96 550 78 Q687.5 60 825 78 Q962.5 96 1100 78 Q1237.5 60 1375 78 Q1512.5 96 1650 78 Q1787.5 60 1925 78 Q2062.5 96 2200 78 V130 H0Z" fill="#5c7400" opacity=".10"/>
+    <path class="w1" d="M0 92 Q137.5 80 275 92 Q412.5 104 550 92 Q687.5 80 825 92 Q962.5 104 1100 92 Q1237.5 80 1375 92 Q1512.5 104 1650 92 Q1787.5 80 1925 92 Q2062.5 104 2200 92 V130 H0Z" fill="#c97a00" opacity=".16"/></g>
+    <text class="f p" x="550" y="52" text-anchor="middle" font-size="34" font-style="italic" fill="#16150f">Think. Plan. Execute.</text>
+    <text class="m" x="550" y="76" text-anchor="middle" font-size="12" letter-spacing="3" fill="#8a897f">ENRICO FRANKE · ENRICOFRANKE.COM</text></svg>
